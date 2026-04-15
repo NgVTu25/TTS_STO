@@ -1,0 +1,6 @@
+keyID:
+029866a381f2
+keyName:
+Master Application Key
+applicationKey:
+005b04251e058fec4e94099b8c91c854da167e4dad
